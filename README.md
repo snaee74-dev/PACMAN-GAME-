@@ -1,6 +1,6 @@
 # PACMAN-GAME-
 A Pac-Man-style maze game featuring Oggy and other familiar characters from Oggy and the Cockroaches. Designed especially for kids, with fun characters and enjoyable gameplay to make the gaming experience more entertaining! 
-🐱 Oggy Cat – Pac-Man Maze Game (CSE 208 Algorithm Lab)
+ Oggy Cat – Pac-Man Maze Game (CSE 208 Algorithm Lab)
 
 A Pac-Man-style maze game developed using C and SDL2, featuring characters from Oggy and the Cockroaches. The player controls Oggy, collects milk, earns bonus rewards, and fights against three ghost enemies.
 
